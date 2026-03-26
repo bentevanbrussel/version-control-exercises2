@@ -1,2 +1,6 @@
 my_answers
+<<<<<<< HEAD
 some other data
+=======
+add a few lines
+>>>>>>> 52c16720f1c94424905244e298c97b6742f729a0
