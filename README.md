@@ -1,2 +1,3 @@
 # version-control-exercises2
-first text
+firs t text
+small changes
